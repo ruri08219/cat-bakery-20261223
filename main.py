@@ -355,11 +355,18 @@ def scene(c):
         c.line((cx - 29, 596), (cx + 29, 596), 8, PINE)
         c.line((cx - 29, 626), (cx + 29, 626), 8, PINE)
 
-    # flour pawprints trailing across the floor
+    # flour pawprints trailing across the floor, door to counter:
+    # the night shift's route, readable at a glance
     for cx, cy, s, r in ((640, 806, 1.1, 0.4), (700, 852, 1.2, -0.3),
                          (606, 880, 1.3, 0.2), (330, 856, 1.2, -0.5),
-                         (262, 812, 1.0, 0.3)):
+                         (262, 812, 1.0, 0.3), (806, 820, 1.05, 0.55),
+                         (884, 862, 1.15, -0.2)):
         pawprint(c, cx, cy, s, FLOUR, r)
+    # dropped wooden spoon, abandoned mid-rush by the counter
+    c.line((742, 902), (806, 874), 13, (196, 148, 92))
+    c.ellipse(820, 868, 26, 15, (214, 170, 110), rot=-0.42)
+    c.ellipse(820, 866, 17, 9, (176, 128, 72), rot=-0.42)
+    c.ellipse(812, 862, 10, 5, FLOUR, rot=-0.42)
 
     # ---- the cat -----------------------------------------------------
     # tail curling out behind, striped
